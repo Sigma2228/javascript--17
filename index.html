@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+         margin: 0 auto;
+    }
+    #wrap {
+        display: flex;
+        justify-content: center;
+    }
+    #list {
+       display: flex;
+       justify-content: center;
+       flex-wrap: wrap;
+        list-style: none;
+        gap: 35px;
+      
+    }
+
+    img {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.3s ease;
+  border-radius: 10px;
+}
+
+img.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+    #btn {
+        width: 80vw;
+        font-size: 24px;
+        height: 40px;
+        border: none;
+        background-color: dodgerblue;
+        color: white;
+        border-radius: 3px;
+    }
+    #btn:hover {
+    
+        cursor: pointer;
+    }
+</style>
+<body>
+    <ul id="list"></ul>
+    <div id="wrap">
+    <button id="btn">Завантажити Ще</button>
+    </div>
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>
